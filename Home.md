@@ -20,6 +20,7 @@ Dockerを利用することで、CUIを使ったコマンドで簡単に仮想�
 インテル バーチャライゼーション・テクノロジー（Intel VT）が有効なPCであること  
 [参考ページ](http://www.atmarkit.co.jp/fsys/kaisetsu/085intelvt/intelvt.html)  
 Windows 10 Proであること（hyper-vを利用するため）  
+
 --------------------------------------------------------------------------------
 
 # Kubernetes環境構築
